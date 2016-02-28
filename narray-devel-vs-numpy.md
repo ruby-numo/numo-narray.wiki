@@ -1,23 +1,22 @@
-| narray-devel (DataType = DFloat, Int64 etc.) | numpy |
+| numo-narray (DataType = DFloat, Int64 etc.) | numpy |
 | ------------- | ------------- |
-| NArray::DataType[start..end] | numpy.arange |
-| NArray::DataType#reshape | numpy.reshape |
-| NArray::DataType.zeros | numpy.zeros |
-| NArray::DataType[start..end] | numpy.linspace |
-| NArray::DataType#shape | numpy.ndarray.shape |
-| NArray::DataType#ndim | numpy.ndarray.ndim |
+| Numo::DataType[start..end] | numpy.arange |
+| Numo::DataType#reshape | numpy.reshape |
+| Numo::DataType.zeros | numpy.zeros |
+| Numo::DataType[start..end] | numpy.linspace |
+| Numo::DataType#shape | numpy.ndarray.shape |
+| Numo::DataType#ndim | numpy.ndarray.ndim |
 | not yet | numpy.meshgrid |
-| NArray::DataType#size | numpy.ndarray.size |
-| NArray::DataType.ones | numpy.ones |
-| NArray::DataType.new | numpy.empty |
-| NArray::DataType#rand | numpy.random |
-|  | numpy.dot |
-|  | numpy.sum(axis=0) |
-|  | numpy.min(axis=1) |
-|  | numpy.cumsum(axis=1) |
-|  | numpy.exp |
-|  | numpy.sqrt |
-|  | numpy.fromfunction |
-|  | numpy.hsplit |
-|  | numpy.copy |
-
+| Numo::DataType#size | numpy.ndarray.size |
+| Numo::DataType.ones | numpy.ones |
+| Numo::DataType.new | numpy.empty |
+| Numo::DataType#rand | numpy.random |
+| Numo::DataType#dot | numpy.dot |
+| Numo::DataType#sum | numpy.sum(axis=0) |
+| Numo::DataType#min | numpy.min(axis=1) |
+| not yet  | numpy.cumsum(axis=1) |
+| Numo::NMath.exp | numpy.exp |
+| Numo::NMath.sqrt | numpy.sqrt |
+| not yet | numpy.fromfunction |
+| not yet | numpy.hsplit |
+| Numo::DataType#copy | numpy.copy |
