@@ -1,9 +1,9 @@
 | numo-narray (DataType = DFloat, Int64 etc.) | numpy |
 | ------------- | ------------- |
-| Numo::DataType[start..end] | numpy.arange |
+| Numo::DataType[start..end] / seq, indgen | numpy.arange |
 | Numo::DataType#reshape | numpy.reshape |
 | Numo::DataType.zeros | numpy.zeros |
-| Numo::DataType[start..end] | numpy.linspace |
+| Numo::DataType[start..end] / seq, indgen | numpy.linspace |
 | Numo::DataType#shape | numpy.ndarray.shape |
 | Numo::DataType#ndim | numpy.ndarray.ndim |
 | not yet | numpy.meshgrid |
