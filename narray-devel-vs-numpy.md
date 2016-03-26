@@ -20,3 +20,5 @@
 | not yet | numpy.fromfunction |
 | not yet | numpy.hsplit |
 | Numo::DataType#copy | numpy.copy |
+| | numpy.corrcoef |
+| | numpy.cov |
