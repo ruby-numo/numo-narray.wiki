@@ -5,3 +5,9 @@ This is Ruby version of [100 numpy exercises](http://www.labri.fr/perso/nrougier
 ```ruby
 
 ```
+
+1. Create a null vector of size 10 but the fifth value which is 1
+
+```ruby
+
+```
