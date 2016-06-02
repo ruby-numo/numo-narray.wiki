@@ -24,3 +24,8 @@ This is Ruby version of [100 numpy exercises](http://www.labri.fr/perso/nrougier
 
     ```
 
+1. Create a 3x3 matrix with values ranging from 0 to 8
+
+    ```ruby
+
+    ```
