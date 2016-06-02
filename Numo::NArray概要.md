@@ -44,6 +44,7 @@ NArray のサブクラスの `new` メソッドにより、配列のメモリが
 NArray オブジェクトを作ります。
 
 ```ruby
+$ irb -r numo/narray
 irb> a = Numo::DFloat.new(4,5,6)
 => Numo::DFloat#shape=[4,5,6](empty)
 
