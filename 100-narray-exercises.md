@@ -13,3 +13,14 @@ This is Ruby version of [100 numpy exercises](http://www.labri.fr/perso/nrougier
     ```
 
 1. Create a vector with values ranging from 10 to 49
+
+    ```ruby
+
+    ```
+
+1. Reverse a vector (first element becomes last)
+
+    ```ruby
+
+    ```
+
