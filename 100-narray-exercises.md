@@ -9,7 +9,8 @@ This is Ruby version of [100 numpy exercises](http://www.labri.fr/perso/nrougier
 1. Create a null vector of size 10
 
     ```ruby
-
+    p Numo::Int32.zeros(10)
+    p Numo::Float32.zeros(10)
     ```
 
 1. Create a null vector of size 10 but the fifth value which is 1
