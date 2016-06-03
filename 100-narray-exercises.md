@@ -31,7 +31,8 @@ This is narray version of [100 numpy exercises](http://www.labri.fr/perso/nrougi
 1. Reverse a vector (first element becomes last)
 
     ```ruby
-
+    Z = Numo::Int32[0..49]
+    p Z.reverse
     ```
 
 1. Create a 3x3 matrix with values ranging from 0 to 8
