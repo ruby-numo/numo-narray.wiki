@@ -1,5 +1,11 @@
 This is Ruby version of [100 numpy exercises](http://www.labri.fr/perso/nrougier/teaching/numpy.100/)
 
+1. Import the narray gem
+
+    ```ruby
+    require "numo/narray"
+    ```
+
 1. Create a null vector of size 10
 
     ```ruby
