@@ -16,7 +16,9 @@ This is Ruby version of [100 numpy exercises](http://www.labri.fr/perso/nrougier
 1. Create a null vector of size 10 but the fifth value which is 1
 
     ```ruby
-
+    Z = Numo::Int32.zeros(10)
+    Z[4] = 1
+    p Z
     ```
 
 1. Create a vector with values ranging from 10 to 49
