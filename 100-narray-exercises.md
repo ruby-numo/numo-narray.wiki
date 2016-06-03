@@ -1,4 +1,4 @@
-This is Ruby version of [100 numpy exercises](http://www.labri.fr/perso/nrougier/teaching/numpy.100/)
+This is narray version of [100 numpy exercises](http://www.labri.fr/perso/nrougier/teaching/numpy.100/)
 
 1. Import the narray gem
 
