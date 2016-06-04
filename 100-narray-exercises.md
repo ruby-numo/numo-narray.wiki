@@ -38,5 +38,6 @@ This is narray version of [100 numpy exercises](http://www.labri.fr/perso/nrougi
 1. Create a 3x3 matrix with values ranging from 0 to 8
 
     ```ruby
-
+    Z = Numo::Int32[0..8].reshape(3,3)
+    p Z
     ```
