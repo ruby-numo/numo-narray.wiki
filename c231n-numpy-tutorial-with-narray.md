@@ -6,3 +6,6 @@ This is narray version of [c231n numpy tutorial](http://cs231n.github.io/python-
 
 ## Datatypes
 
+## Array math
+
+## Broadcasting
