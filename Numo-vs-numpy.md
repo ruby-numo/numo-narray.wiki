@@ -22,3 +22,4 @@
 | Numo::DataType#copy | numpy.copy |
 | | numpy.corrcoef |
 | | numpy.cov |
+| | numpy.nonzero |
