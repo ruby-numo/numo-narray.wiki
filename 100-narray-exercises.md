@@ -41,3 +41,10 @@ This is narray version of [100 numpy exercises](http://www.labri.fr/perso/nrougi
     Z = Numo::Int32[0..8].reshape(3,3)
     p Z
     ```
+
+1. Find indices of non-zero elements from [1,2,0,0,4,0]
+
+    ```ruby
+
+
+    ```
