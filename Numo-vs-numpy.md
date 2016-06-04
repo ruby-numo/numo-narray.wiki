@@ -23,3 +23,4 @@
 | | numpy.corrcoef |
 | | numpy.cov |
 | | numpy.nonzero |
+| | numpy.eye |
