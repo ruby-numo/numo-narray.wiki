@@ -52,6 +52,6 @@ This is narray version of [100 numpy exercises](http://www.labri.fr/perso/nrougi
 1. Create a 3x3 identity matrix
 
     ```ruby
-
-
+    Z = Numo::DFloat.eye(3)
+    p Z
     ```
