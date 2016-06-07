@@ -268,25 +268,27 @@ NArray の演算は、基本的に要素ごと(element-wise)の演算です。
 ### Upcast
 
 `a*b` などの演算で、 `a` と `b` で型が異なる場合に、結果の型を決めるルールを Upcast といいます。
-Numo::NArray では、下に書かれた順に、右の方の型に揃えるというルールにしています。
+Numo::NArray では、基本的には下に書かれた順に、右の方の型に揃えるというルールにしています。
 
     Ruby Numeric -> Numo::Int,UInt -> Numo::Float -> Numo::Complex -> Numo::RObject
 
 Intのサイズや単精度・倍精度で異なる場合は大きい方の型になります。
-1つ例外があって、Ruby Float と Numo::Int32 などの整数型の場合は、結果の型は Numo::DFloat になります。
+また、Ruby Float と、Numo::Int32 など整数 NArray との演算では、結果は Numo::DFloat になります。
 
 Upcast ルールを決めているのは、各型クラスネームスペースの UPCAST 定数にアサインされた Hash データです。
-例えば Numo::SFloat::UPCAST の内容は次のようになります。
+例えば Numo::Int32::UPCAST の内容は次のようになります。
 
 ```ruby
-irb> Numo::SFloat::UPCAST
-=> {Array=>Numo::SFloat, Fixnum=>Numo::SFloat, Bignum=>Numo::SFloat,
-Float=>Numo::SFloat, Complex=>Numo::SComplex, false=>Numo::SFloat,
-Numo::DComplex=>Numo::DComplex, Numo::SComplex=>Numo::SComplex,
-Numo::DFloat=>Numo::DFloat, Numo::SFloat=>Numo::SFloat}
-```
+irb> Numo::Int32::UPCAST
+=> {Array=>Numo::Int32, Fixnum=>Numo::Int32, Bignum=>Numo::Int32,
+    Float=>Numo::DFloat, Complex=>Numo::DComplex,
+    false=>Numo::Int32, Numo::DComplex=>Numo::DComplex,
+    Numo::SComplex=>Numo::SComplex, Numo::DFloat=>Numo::DFloat,
+    Numo::SFloat=>Numo::SFloat, Numo::Int64=>Numo::Int64,
+    Numo::Int32=>Numo::Int32, Numo::UInt64=>Numo::Int64}
+``
 
-ここに含まれない Int32 型の時は、Numo::Int32::UPCAST を見に行く、というようにして決まります。
+ここに含まれない Int8 型の時は、Numo::Int8::UPCAST を見に行く、というようにして決まります。
 
 
 ### Broadcast
