@@ -72,7 +72,8 @@ shape とは、多次元配列における各次元のサイズの配列です�
 
     store(another_array)
     fill(item)
-    seq(begin,step), indgen
+    seq([begin,step]), indgen
+    eye([offset,element])
     rand
 
 ```ruby
@@ -233,8 +234,13 @@ irb> a.slice(1..2,3)
 
 以下のメソッドは、配列の shape を変更したビューを返します。
 
-    flatten
-    transpose
+    flatten([dim0,dim1,...])
+    transpose([dim0,dim1,...])
+    expand_dims(dim)
+    diagonal(offset, [ax1,ax2])
+
+以下のメソッドは、配列の shape を変更したコピーを返します。
+
     reshape
 
 ## 配列演算
@@ -249,6 +255,7 @@ NArray には以下の演算メソッドがあります。
     divmod
     **
     -@
+    abs
 
 NArray の演算は、基本的に要素ごと(element-wise)の演算です。
 以下のルールがあります。
@@ -364,6 +371,9 @@ NArray は、次の条件メソッドを持ちます。
     lt (<)
     le (<=)
     neary_eq
+    isnan
+    isinf
+    isfinite
 
 これらは Numo::Bit 配列を返します。
 Numo::Bit 配列は、次のメソッドを持ちます。
@@ -411,12 +421,16 @@ irb> a
 次の統計メソッドが定義されています。
 
     sum
+    prod
     mean
     stddev
     var
     rms
     min
+    min_index
     max
+    max_index
+    minmax
     cumsum
     cumprod
     sort
@@ -428,4 +442,4 @@ irb> a
 
 ## NMath
 
-三角関数などが定義されています。
+sqrt, exp, log, 三角関数などが定義されています。
