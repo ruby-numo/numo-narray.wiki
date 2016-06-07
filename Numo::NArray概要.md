@@ -286,7 +286,7 @@ irb> Numo::Int32::UPCAST
     Numo::SComplex=>Numo::SComplex, Numo::DFloat=>Numo::DFloat,
     Numo::SFloat=>Numo::SFloat, Numo::Int64=>Numo::Int64,
     Numo::Int32=>Numo::Int32, Numo::UInt64=>Numo::Int64}
-``
+```
 
 ここに含まれない Int8 型の時は、Numo::Int8::UPCAST を見に行く、というようにして決まります。
 
