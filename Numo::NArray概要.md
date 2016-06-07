@@ -73,7 +73,7 @@ shape とは、多次元配列における各次元のサイズの配列です�
     store(another_array)
     fill(item)
     seq([begin,step]), indgen
-    eye([offset,element])
+    eye([element,offset])
     rand
 
 ```ruby
