@@ -267,8 +267,15 @@ NArray の演算は、基本的に要素ごと(element-wise)の演算です。
 
 ### Upcast
 
-Upcast とは、`a*b` のような演算で `a` と `b` で型が異なる場合に、結果の型を決めるルールです。
-各 NArray クラスの UPCAST 定数に Hash として保持しています。
+`a*b` などの演算で、 `a` と `b` で型が異なる場合に、結果の型を決めるルールを Upcast といいます。
+Numo::NArray では、下に書かれた順に、右の方の型に揃えるというルールにしています。
+
+    Ruby Numeric -> Numo::Int,UInt -> Numo::Float -> Numo::Complex -> Numo::RObject
+
+Intのサイズや単精度・倍精度で異なる場合は大きい方の型になります。
+1つ例外があって、Ruby Float と Numo::Int32 などの整数型の場合は、結果の型は Numo::DFloat になります。
+
+Upcast ルールを決めているのは、各型クラスネームスペースの UPCAST 定数にアサインされた Hash データです。
 例えば Numo::SFloat::UPCAST の内容は次のようになります。
 
 ```ruby
