@@ -20,7 +20,7 @@
 | not yet | numpy.fromfunction |
 | not yet | numpy.hsplit |
 | Numo::DataType#copy | numpy.copy |
-| | numpy.corrcoef |
-| | numpy.cov |
-| | numpy.nonzero |
-| | numpy.eye |
+| not yet | numpy.corrcoef |
+| not yet | numpy.cov |
+| (na.ne(0)).where | numpy.nonzero |
+| Numo::DataType.eye | numpy.eye |
