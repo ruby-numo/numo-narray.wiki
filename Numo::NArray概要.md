@@ -73,6 +73,7 @@ shape とは、多次元配列における各次元のサイズの配列です�
     store(another_array)
     fill(item)
     seq([begin,step]), indgen
+    logseq(begin,step,[base])
     eye([element,offset])
     rand
 
@@ -121,6 +122,14 @@ irb> Numo::DFloat.ones(2,4,6)
   [1, 1, 1, 1, 1, 1], 
   [1, 1, 1, 1, 1, 1], 
   [1, 1, 1, 1, 1, 1]]]
+
+irb> Numo::DFloat.linspace(-5,5,7)
+=> Numo::DFloat#shape=[7]
+[-5, -3.33333, -1.66667, 0, 1.66667, 3.33333, 5]
+
+irb> Numo::DFloat.logspace(4,0,5,2)
+=> Numo::DFloat#shape=[5]
+[16, 8, 4, 2, 1]
 ```
 
 ## 配列のインデックス
