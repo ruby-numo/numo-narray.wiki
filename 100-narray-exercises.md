@@ -81,9 +81,9 @@ This is narray version of
 
     Ruby:
     ```ruby
-    p Numo::Int64[10...50]
-    p Numo::Int64[10..49]
-    p Numo::Int64.new(40).seq(10)
+    p Numo::Int32[10...50]
+    p Numo::Int32[10..49]
+    p Numo::Int32.new(40).seq(10)
     ```
 
 1. Reverse a vector (first element becomes last) (★☆☆)
@@ -96,7 +96,7 @@ This is narray version of
 
     Ruby:
     ```ruby
-    Numo::Int64.new(50).seq.reverse
+    Numo::Int32.new(50).seq.reverse
     ```
 
 1. Create a 3x3 matrix with values ranging from 0 to 8 (★☆☆)
@@ -109,7 +109,7 @@ This is narray version of
 
     Ruby:
     ```ruby
-    Numo::Int64.new(3,3).seq
+    Numo::Int32.new(3,3).seq
     ```
 
 1. Find indices of non-zero elements from [1,2,0,0,4,0] (★☆☆)
@@ -224,8 +224,8 @@ This is narray version of
 
     Ruby:
     ```ruby
-    z = Numo::Int64.zeros(5,5)
-    z.diagonal(-1)[] = Numo::Int64[1..4]
+    z = Numo::Int32.zeros(5,5)
+    z.diagonal(-1)[] = Numo::Int32[1..4]
     p z
     ```
 
@@ -304,7 +304,7 @@ This is narray version of
     ```ruby
     x = Numo::DFloat.ones(5,3)
     y = Numo::DFloat.ones(3,2)
-    z = x.dot(y)
+    z = x.dot y
     p z
     ```
 
