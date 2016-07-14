@@ -38,9 +38,8 @@ This is narray version of
 
     Ruby:
     ```ruby
-    p Numo::Int32.zeros(10)
-    p Numo::Float64.zeros(10)
-    p Numo::NArray[*[0]*10]
+    z = Numo::Float64.zeros(10)
+    p z
     ```
 
 1. How to get the documentation of the numpy add function from the command line ? (★☆☆)
@@ -81,9 +80,8 @@ This is narray version of
 
     Ruby:
     ```ruby
-    p Numo::Int32[10...50]
-    p Numo::Int32[10..49]
-    p Numo::Int32.new(40).seq(10)
+    z = Numo::Int32[10..49]
+    p z
     ```
 
 1. Reverse a vector (first element becomes last) (★☆☆)
@@ -96,7 +94,8 @@ This is narray version of
 
     Ruby:
     ```ruby
-    Numo::Int32.new(50).seq.reverse
+    z = Numo::Int32.new(50).seq
+    z = z.reverse
     ```
 
 1. Create a 3x3 matrix with values ranging from 0 to 8 (★☆☆)
@@ -109,7 +108,8 @@ This is narray version of
 
     Ruby:
     ```ruby
-    Numo::Int32.new(3,3).seq
+    z = Numo::Int32.new(3,3).seq
+    p z
     ```
 
 1. Find indices of non-zero elements from [1,2,0,0,4,0] (★☆☆)
@@ -122,7 +122,8 @@ This is narray version of
 
     Ruby:
     ```ruby
-    p Numo::NArray[1,2,0,0,4,0].ne(0).where
+    nz = Numo::NArray[1,2,0,0,4,0].ne(0).where
+    p nz
     ```
 
 1. Create a 3x3 identity matrix (★☆☆)
@@ -135,7 +136,8 @@ This is narray version of
 
     Ruby:
     ```ruby
-    p Numo::Float64.eye(3)
+    z = Numo::Float64.eye(3)
+    p z
     ```
 
 1. Create a 3x3x3 array with random values (★☆☆)
@@ -148,7 +150,8 @@ This is narray version of
 
     Ruby:
     ```ruby
-    p Numo::Float64.new(3,3,3).rand
+    z = Numo::Float64.new(3,3,3).rand
+    p z
     ```
 
 1. Create a 10x10 array with random values and find the minimum and maximum values (★☆☆)
@@ -162,7 +165,9 @@ This is narray version of
 
     Ruby:
     ```ruby
-    p Numo::Float64.new(3,3,3).rand.minmax
+    z = Numo::Float64.new(3,3,3).rand
+    zmin, zmax = z.minmax
+    p zmin, zmax
     ```
 
 1. Create a random vector of size 30 and find the mean value  (★☆☆)
@@ -176,7 +181,9 @@ This is narray version of
 
     Ruby:
     ```ruby
-    p Numo::Float64.new(30).rand.mean
+    z = Numo::Float64.new(30).rand
+    m = z.mean
+    p m
     ```
 
 1. Create a 2d array with 1 on the border and 0 inside  (★☆☆)
@@ -191,7 +198,6 @@ This is narray version of
     ```ruby
     z = Numo::Float64.ones(10,10)
     z[1..-2,1..-2] = 0
-    p z
     ```
 
 1. What is the result of the following expression ? (★☆☆)
