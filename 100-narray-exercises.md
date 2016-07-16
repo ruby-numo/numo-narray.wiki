@@ -277,7 +277,7 @@ print(Z)
 
     Ruby:
     ```ruby
-# todo
+# todo: tile
 ```
 
 1. Normalize a 5x5 random matrix (★☆☆)
@@ -421,7 +421,10 @@ print(equal)
 
     Ruby:
     ```ruby
-# todo
+a = Numo::Int32.new(5).rand(2)
+b = Numo::Int32.new(5).rand(2)
+equal = a.eq(b).all?
+p equal
 ```
 
 1. Make an array immutable (read-only) (★★☆)
@@ -492,6 +495,7 @@ print(Z)
 
     Ruby:
     ```ruby
+# todo: meshgrid
 ```
 
 1. Given two arrays, X and Y, construct the Cauchy matrix C (Cij = 1/(xi - yj))
@@ -508,7 +512,7 @@ print(np.linalg.det(C))
 
     Ruby:
     ```ruby
-# todo
+# todo: linalg.det
 ```
 
 1. Print the minimum and maximum representable value for each numpy scalar type (★★☆)
@@ -526,7 +530,7 @@ print(np.linalg.det(C))
 
     Ruby:
     ```ruby
-# todo
+# todo: Int32::MIN/MAX, etc
 ```
 
 1. How to print all the values of an array ?  (★★☆)
@@ -603,6 +607,7 @@ print(D)
 
     Ruby:
     ```ruby
+# todo: cdist
 ```
 
 1. How to convert a float (32 bits) array into an integer (32 bits) in place ?
@@ -690,7 +695,7 @@ np.put(Z, np.random.choice(range(n*n), p, replace=False),1)
 
     Ruby:
     ```ruby
-# todo
+# todo: choise
 ```
 
 1. Subtract the mean of each row of a matrix (★★☆)
@@ -727,7 +732,9 @@ print(Z[Z[:,1].argsort()])
 
     Ruby:
     ```ruby
-# todo
+z = Numo::Int32.new(3,3).rand(10)
+p z
+p z[z[true,1].sort_index,true]
 ```
 
 1. How to tell if a given 2D array has null columns ? (★★☆)
@@ -737,12 +744,16 @@ print(Z[Z[:,1].argsort()])
 # Author: Warren Weckesser
 
 Z = np.random.randint(0,3,(3,10))
+print(Z)
+print(Z.any(axis=0))
 print((~Z.any(axis=0)).any())
 ```
 
     Ruby:
     ```ruby
-# todo
+z = Numo::Int32.new(3,10).rand(3)
+(~z.ne(0).any?(0)).any?
+# todo: any?(axis)
 ```
 
 1. Find the nearest value from a given value in an array (★★☆)
