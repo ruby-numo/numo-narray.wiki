@@ -1,4 +1,4 @@
-This is narray version of
+This is Ruby/Numo::NArray version of
 [100 numpy exercises](http://www.labri.fr/perso/nrougier/teaching/numpy.100/)
 ([Repository](https://github.com/rougier/numpy-100))
 
@@ -75,9 +75,11 @@ printf "%d bytes", z.byte_size
 #### 5.  How to get the documentation of the numpy add function from the command line? (★☆☆)
 
 Python:
+
 $ `python -c "import numpy; numpy.info(numpy.add)"`
 
 Ruby:
+
 $ `ri 'Numo::DFloat#+'`
 
 
@@ -553,7 +555,7 @@ tomorrow  = np.datetime64('today', 'D') + np.timedelta64(1, 'D')
 
 Ruby:
 ```ruby
-# use built-in library
+# use built-in class
 ```
 
 #### 34. How to get all the dates corresponding to the month of July 2016? (★★☆)
@@ -567,7 +569,7 @@ print(Z)
 
 Ruby:
 ```ruby
-# use built-in library
+# use built-in class
 ```
 
 #### 35. How to compute ((A+B)\*(-A/2)) in place (without copy)? (★★☆)
@@ -943,9 +945,9 @@ print(Z)
 Ruby:
 ```ruby
 require "stringio"
-s = StringIO.new("""1, 2, 3, 4, 5\n
-                    6,  ,  , 7, 8\n
-                     ,  , 9,10,11\n""")
+s = StringIO.new("1, 2, 3, 4, 5
+                  6,  ,  , 7, 8
+                   ,  , 9,10,11")
 z = Numo::NArray[*s.readlines.map{|l| l.split(",").map{|x| x.strip.empty? ? Float::NAN : x.to_f}}]
 ```
 
@@ -1458,12 +1460,12 @@ print(distance(P0, P1, p))
 Ruby:
 ```ruby
 def distance(p0, p1, p)
-t = p1 - p0
-l = (t**2).sum(1)
-u = -((p0[true,0]-p[false,0])*t[true,0] + (p0[true,1]-p[false,1])*t[true,1]) / l
-u = u.reshape(u.size,1)
-d = p0 + u*t - p
-return Numo::NMath.sqrt((d**2).sum(1))
+  t = p1 - p0
+  l = (t**2).sum(1)
+  u = -((p0[true,0]-p[false,0])*t[true,0] + (p0[true,1]-p[false,1])*t[true,1]) / l
+  u = u.reshape(u.size,1)
+  d = p0 + u*t - p
+  return Numo::NMath.sqrt((d**2).sum(1))
 end
 
 p0 = Numo::DFloat.new(10,2).rand(-10,10)
@@ -1629,8 +1631,8 @@ Ruby:
 ```ruby
 module Symetric
   def []=(i,j,value)
-super(i,j,value)
-super(j,i,value) if i != j
+    super(i,j,value)
+    super(j,i,value) if i != j
   end
 end
 
@@ -1727,8 +1729,8 @@ Ruby:
 def iterate(z)
   # Count neighbours
   n = z[0..-3,0..-3] + z[0..-3,1..-2] + z[0..-3,2..-1] +
-  z[1..-2,0..-3]                  + z[1..-2,2..-1] +
-  z[2..-1,0..-3] + z[2..-1,1..-2] + z[2..-1,2..-1]
+      z[1..-2,0..-3]                  + z[1..-2,2..-1] +
+      z[2..-1,0..-3] + z[2..-1,1..-2] + z[2..-1,2..-1]
 
   # Apply rules
   birth = n.eq(3) & z[1..-2,1..-2].eq(0)
@@ -1800,9 +1802,9 @@ def cartesian(*arrays)
 
   ix = Numo::Int32.zeros(*shape, asz)
   arrays.each_with_index do |arr,n|
-s = [1]*asz
-s[n] = arr.size
-ix[false,n] = arr.reshape(*s)
+    s = [1]*asz
+    s[n] = arr.size
+    ix[false,n] = arr.reshape(*s)
   end
   return ix.reshape(ix.size/asz,asz)
 end
