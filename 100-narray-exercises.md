@@ -494,7 +494,6 @@ Ruby:
 ```ruby
 z = Numo::DFloat.new(10).rand(-10,+10)
 p (z + (0.5*z.sign)).trunc
-# todo: trunc, sign
 ```
 
 #### 30. How to find common values between two arrays? (★☆☆)
