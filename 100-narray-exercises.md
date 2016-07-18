@@ -2009,7 +2009,7 @@ x = Numo::NArray[[1.0, 0.0, 3.0, 8.0],
 n = 4
 b = (x%1).eq(0)
 m = Numo::Bit.cast(x.shape[0].times.map{|i| b[i,true].all?})
-m &= x.sum(axis=-1).eq(n)
+m &= x.sum(-1).eq(n)
 p x[m.where,true]
 # todo: all?(axis)
 ```
