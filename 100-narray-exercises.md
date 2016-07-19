@@ -75,11 +75,9 @@ printf "%d bytes", z.byte_size
 #### 5.  How to get the documentation of the numpy add function from the command line? (★☆☆)
 
 Python:
-
 $ `python -c "import numpy; numpy.info(numpy.add)"`
 
 Ruby:
-
 $ `ri 'Numo::DFloat#+'`
 
 
@@ -494,6 +492,7 @@ Ruby:
 ```ruby
 z = Numo::DFloat.new(10).rand(-10,+10)
 p (z + (0.5*z.sign)).trunc
+# todo: copysign
 ```
 
 #### 30. How to find common values between two arrays? (★☆☆)
@@ -1279,12 +1278,12 @@ print(Z0)
 
 Ruby:
 ```ruby
-# todo: rangewithstep
 z = Numo::NArray[1,2,3,4,5]
 nz = 3
 z0 = Numo::Int32.zeros(z.size + (z.size-1)*(nz))
-z0[(0..-1).step(nz+1)] = z
-p z0
+# todo: rangewithstep
+# z0[(0..-1).step(nz+1)] = z
+# p z0
 ```
 
 #### 71. Consider an array of dimension (5,5,3), how to mulitply it by an array with dimensions (5,5)? (★★★)
@@ -2009,7 +2008,7 @@ x = Numo::NArray[[1.0, 0.0, 3.0, 8.0],
 n = 4
 b = (x%1).eq(0)
 m = Numo::Bit.cast(x.shape[0].times.map{|i| b[i,true].all?})
-m &= x.sum(-1).eq(n)
+m &= x.sum(axis=-1).eq(n)
 p x[m.where,true]
 # todo: all?(axis)
 ```
@@ -2035,7 +2034,7 @@ x = Numo::DFloat.new(100).rand
 n = 1000 # number of bootstrap samples
 idx = Numo::Int32.new(n, x.size).rand(x.size)
 means = x[idx].mean(1)
-confint = means[means.size/100.0*Numo::DFloat[2.5, 97.5]]
+confint = means[means.sort_index[means.size/100.0*Numo::DFloat[2.5, 97.5]]]
 p confint
 # todo: percentile, rand_norm
 ```
