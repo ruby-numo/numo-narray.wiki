@@ -1958,6 +1958,13 @@ np.einsum('i,j', A, B)    # np.outer(A, B)
 Ruby:
 ```ruby
 # no method: einsum
+a = Numo::DFloat.new(10).rand(0,1)
+b = Numo::DFloat.new(10).rand(0,1)
+
+a.sum           # np.sum(A)
+a*b             # A * B
+a.mulsum(b)     # np.inner(A, B)
+a[false,:new]*b # np.outer(A, B)
 ```
 
 #### 98. Considering a path described by two vectors (X,Y), how to sample it using equidistant samples (★★★)?
