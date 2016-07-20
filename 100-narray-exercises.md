@@ -239,6 +239,7 @@ Ruby:
 ```ruby
 z = Numo::DFloat.ones(10,10)
 z[1..-2,1..-2] = 0
+p z
 ```
 
 #### 16. How to add a border (filled with 0's) around an existing array? (★☆☆)
