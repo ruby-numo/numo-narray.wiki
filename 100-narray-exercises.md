@@ -75,9 +75,11 @@ printf "%d bytes", z.byte_size
 #### 5.  How to get the documentation of the numpy add function from the command line? (★☆☆)
 
 Python:
+
 $ `python -c "import numpy; numpy.info(numpy.add)"`
 
 Ruby:
+
 $ `ri 'Numo::DFloat#+'`
 
 
@@ -109,8 +111,7 @@ print(Z)
 
 Ruby:
 ```ruby
-z = Numo::DFloat.zeros(10)
-z[4] = 1
+z = Numo::DFloat[10..49]
 p z
 ```
 
@@ -2006,8 +2007,7 @@ x = Numo::NArray[[1.0, 0.0, 3.0, 8.0],
                  [2.0, 0.0, 1.0, 1.0],
                  [1.5, 2.5, 1.0, 0.0]]
 n = 4
-b = (x%1).eq(0)
-m = Numo::Bit.cast(x.shape[0].times.map{|i| b[i,true].all?})
+m = (x%1).eq(0).count_false(-1).eq(0)
 m &= x.sum(axis=-1).eq(n)
 p x[m.where,true]
 # todo: all?(axis)
@@ -2023,7 +2023,7 @@ Python:
 X = np.random.randn(100) # random 1D array
 N = 1000 # number of bootstrap samples
 idx = np.random.randint(0, X.size, (N, X.size))
-means = X[idx].mean(axis=1)
+means = X[idx].mean(1)
 confint = np.percentile(means, [2.5, 97.5])
 print(confint)
 ```
