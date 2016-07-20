@@ -203,7 +203,7 @@ print(Zmin, Zmax)
 
 Ruby:
 ```ruby
-z = Numo::DFloat.new(3,3,3).rand
+z = Numo::DFloat.new(10,10).rand
 zmin, zmax = z.minmax
 p zmin, zmax
 ```
