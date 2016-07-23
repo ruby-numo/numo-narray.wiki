@@ -1068,7 +1068,6 @@ Ruby:
 ```ruby
 z = Numo::Int32.new(3,10).rand(3)
 (~z.ne(0).any?(0)).any?
-# todo: any?(axis)
 ```
 
 #### 61. Find the nearest value from a given value in an array (★★☆)
@@ -1891,11 +1890,10 @@ print(U)
 Ruby:
 ```ruby
 z = Numo::Int32.new(10,3).rand(5)
-e = (z[true,1..-1].eq z[true,0..-2]).count_false(1).eq(0)
+e = (z[true,1..-1].eq z[true,0..-2]).all?(1)
 u = z[(~e).where,true]
 p z
 p u
-# todo: all?(axis)
 ```
 
 #### 95. Convert a vector of ints into a matrix binary representation (★★★)
@@ -2015,10 +2013,9 @@ x = Numo::NArray[[1.0, 0.0, 3.0, 8.0],
                  [2.0, 0.0, 1.0, 1.0],
                  [1.5, 2.5, 1.0, 0.0]]
 n = 4
-m = (x%1).eq(0).count_false(-1).eq(0)
-m &= x.sum(axis=-1).eq(n)
+m = (x%1).eq(0).all?(-1)
+m &= x.sum(-1).eq(n)
 p x[m.where,true]
-# todo: all?(axis)
 ```
 
 #### 100. Compute bootstrapped 95% confidence intervals for the mean of a 1D array X (i.e., resample the elements of an array with replacement N times, compute the mean of each sample, and then compute percentiles over the means). (★★★)
