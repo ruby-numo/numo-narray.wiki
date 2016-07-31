@@ -650,7 +650,12 @@ print(Z)
 
 Ruby:
 ```ruby
-# no generator in ruby
+g = Enumerator.new do |y|
+  10.times{|x| y << x}
+end
+z = Numo::DFloat[*g.take(10)]
+p z
+# no method: fromiter
 ```
 
 #### 39. Create a vector of size 10 with values ranging from 0 to 1, both excluded (★★☆)
