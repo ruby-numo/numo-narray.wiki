@@ -556,6 +556,10 @@ tomorrow  = np.datetime64('today', 'D') + np.timedelta64(1, 'D')
 Ruby:
 ```ruby
 # use built-in class
+require "date"
+yesterday = Date.today - 1
+today     = Date.today
+tomorrow  = Date.today + 1
 ```
 
 #### 34. How to get all the dates corresponding to the month of July 2016? (★★☆)
@@ -570,6 +574,9 @@ print(Z)
 Ruby:
 ```ruby
 # use built-in class
+require "date"
+z = *Date.new(2016,7)..Date.new(2016,8)
+p z
 ```
 
 #### 35. How to compute ((A+B)\*(-A/2)) in place (without copy)? (★★☆)
