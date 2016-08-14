@@ -418,6 +418,7 @@ Ruby:
 ```ruby
 z = Numo::Int32.new(11).seq
 z[(3 < z) & (z <= 8)] *= -1
+p z
 ```
 
 #### 26. What is the output of the following script? (★☆☆)
