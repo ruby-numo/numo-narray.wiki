@@ -83,10 +83,10 @@ shape とは、多次元配列における各次元のサイズの配列です�
 
     store(another_array)
     fill(item)
-    seq([begin,step]), indgen
-    logseq(begin,step,[base])
-    eye([element,offset])
-    rand
+    seq([begin, step]), indgen
+    logseq(begin, step [,base])
+    eye([element, offset])
+    rand([[low,] high])
 
 ```ruby
 irb> Numo::DFloat.new(2,4,6).seq
