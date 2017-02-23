@@ -25,3 +25,4 @@
 | (na.ne(0)).where | numpy.nonzero |
 | Numo::DataType.eye | numpy.eye |
 | | numpy.random.seed |
+| | numpy.concatenate |
