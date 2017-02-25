@@ -18,11 +18,11 @@
 | Numo::NMath.exp | numpy.exp |
 | Numo::NMath.sqrt | numpy.sqrt |
 | not yet | numpy.fromfunction |
-| not yet | numpy.hsplit |
+| Numo::NArray#hsplit | numpy.hsplit |
 | Numo::DataType#copy | numpy.copy |
 | not yet | numpy.corrcoef |
 | not yet | numpy.cov |
 | (na.ne(0)).where | numpy.nonzero |
 | Numo::DataType.eye | numpy.eye |
 | Numo::NArray.srand | numpy.random.seed |
-| | numpy.concatenate |
+| Numo::NArray#concatenate | numpy.concatenate |
