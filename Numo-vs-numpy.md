@@ -14,7 +14,7 @@
 | Numo::DataType#dot | numpy.dot |
 | Numo::DataType#sum | numpy.sum(axis=0) |
 | Numo::DataType#min | numpy.min(axis=1) |
-| not yet  | numpy.cumsum(axis=1) |
+| Numo::DataType#cumsum  | numpy.cumsum(axis=1) |
 | Numo::NMath.exp | numpy.exp |
 | Numo::NMath.sqrt | numpy.sqrt |
 | not yet | numpy.fromfunction |
