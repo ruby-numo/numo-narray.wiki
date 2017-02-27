@@ -308,11 +308,13 @@ print(Z)
 
 Ruby:
 ```ruby
-# todo: rangewithstep
-x = Numo::Int32.new(1,8).seq
-y = Numo::Int32.new(8,1).seq
-z = (x+y)%2
+z = Numo::Int32.zeros(8,8)
+z[(1..-1).step(2),(0..-1).step(2)] = 1
+z[(0..-1).step(2),(1..-1).step(2)] = 1
 p z
+
+# z = (Numo::Int32.new(1,8).seq + Numo::Int32.new(8,1).seq) % 2
+# p z
 ```
 
 #### 20. Consider a (6,7,8) shape array, what is the index (x,y,z) of the 100th element?
@@ -341,7 +343,8 @@ print(Z)
 
 Ruby:
 ```ruby
-# todo: tile
+z = Numo::NArray[[0,1],[1,0]].tile(4,4)
+p z
 ```
 
 #### 22. Normalize a 5x5 random matrix (★☆☆)
@@ -1295,9 +1298,8 @@ Ruby:
 z = Numo::NArray[1,2,3,4,5]
 nz = 3
 z0 = Numo::Int32.zeros(z.size + (z.size-1)*(nz))
-# todo: rangewithstep
-# z0[(0..-1).step(nz+1)] = z
-# p z0
+z0[(0..-1).step(nz+1)] = z
+p z0
 ```
 
 #### 71. Consider an array of dimension (5,5,3), how to mulitply it by an array with dimensions (5,5)? (★★★)
@@ -1372,7 +1374,7 @@ print(A)
 
 Ruby:
 ```ruby
-# todo: bincount, repeat
+# todo: bincount
 ```
 
 #### 75. How to compute averages using a sliding window over an array? (★★★)
