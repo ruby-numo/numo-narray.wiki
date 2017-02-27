@@ -2050,11 +2050,11 @@ print(confint)
 
 Ruby:
 ```ruby
-x = Numo::DFloat.new(100).rand
+x = Numo::DFloat.new(100).rand_norm
 n = 1000 # number of bootstrap samples
 idx = Numo::Int32.new(n, x.size).rand(x.size)
 means = x[idx].mean(1)
 confint = means[means.sort_index[means.size/100.0*Numo::DFloat[2.5, 97.5]]]
 p confint
-# todo: percentile, rand_norm
+# todo: percentile
 ```
