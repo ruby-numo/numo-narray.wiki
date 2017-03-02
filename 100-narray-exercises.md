@@ -1170,7 +1170,9 @@ print(Z)
 
 Ruby:
 ```ruby
-# todo: bincount
+z = Numo::Int32.ones(10)
+i = Numo::Int32.new(20).rand(0,z.size)
+z += i.bincount(minlength:z.size)
 ```
 
 #### 65. How to accumulate elements of a vector (X) to an array (F) based on an index list (I)? (★★★)
@@ -1188,7 +1190,10 @@ print(F)
 
 Ruby:
 ```ruby
-# todo: bincount
+x = [1,2,3,4,5,6]
+i = [1,3,9,3,4,1]
+f = Numo::NArray[*i].bincount(x)
+p f
 ```
 
 #### 66. Considering a (w,h,3) image of (dtype=ubyte), compute the number of unique colors (★★★)
@@ -1248,7 +1253,12 @@ print(D_means)
 
 Ruby:
 ```ruby
-# todo: bincount
+d = Numo::DFloat.new(100).rand(0,1)
+s = Numo::Int32.new(100).rand(0,10)
+d_sums = s.bincount(d)
+d_counts = s.bincount
+d_means = d_sums / d_counts
+p d_means
 ```
 
 #### 69. How to get the diagonal of a dot product? (★★★)
@@ -1374,7 +1384,10 @@ print(A)
 
 Ruby:
 ```ruby
-# todo: bincount
+a = Numo::NArray[1,1,2,3,4,4,6]
+c = a.bincount
+a = a.seq.repeat(c)
+p a
 ```
 
 #### 75. How to compute averages using a sliding window over an array? (★★★)
@@ -1596,7 +1609,8 @@ print(np.bincount(Z).argmax())
 
 Ruby:
 ```ruby
-# todo: bincount
+z = Numo::Int32.new(50).rand(0,10)
+z.bincount.max_index
 ```
 
 #### 84. Extract all the contiguous 3x3 blocks from a random 10x10 matrix (★★★)
