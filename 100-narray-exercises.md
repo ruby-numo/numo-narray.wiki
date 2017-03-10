@@ -129,6 +129,8 @@ Ruby:
 ```ruby
 z = Numo::Int32.new(50).seq
 z = z.reverse
+# or
+z = z[(-1..0).step(-1)]
 ```
 
 #### 9.  Create a 3x3 matrix with values ranging from 0 to 8 (★☆☆)
@@ -496,9 +498,8 @@ print (np.trunc(Z + np.copysign(0.5, Z)))
 
 Ruby:
 ```ruby
-z = Numo::DFloat.new(10).rand(-10,+10)
-p (z + (0.5*z.sign)).trunc
-# todo: copysign
+z = Numo::DFloat.new(10).seq(-10,2.1) #rand(-10,+10)
+p (z + Numo::DFloat[0.5].copysign(z)).trunc
 ```
 
 #### 30. How to find common values between two arrays? (★☆☆)
@@ -1520,8 +1521,7 @@ Ruby:
 p0 = Numo::DFloat.new(10,2).rand(-10,10)
 p1 = Numo::DFloat.new(10,2).rand(-10,10)
 p  = Numo::DFloat.new(10,2).rand(-10,10)
-p a = p.shape[0].times.map{|i| distance(p0, p1, p.slice(i,true))}
-# todo: concat narray
+p Numo::NArray[*(0...p.shape[0]).map{|i| distance(p0, p1, p[i,true])}]
 ```
 
 #### 80. Consider an arbitrary array, write a function that extract a subpart with a fixed shape and centered on a given element (pad with a `fill` value when necessary) (★★★)
@@ -1944,7 +1944,12 @@ print(np.unpackbits(I[:, np.newaxis], axis=1))
 
 Ruby:
 ```ruby
-# todo: bit
+i = Numo::NArray[0, 1, 2, 3, 15, 16, 32, 64, 128]
+b = Numo::Int32.cast((i[true,:new] & (2**Numo::Int32.new(8).seq)).ne 0)
+p b.reverse(1)
+
+i = Numo::UInt8[0, 1, 2, 3, 15, 16, 32, 64, 128]
+p Numo::Bit.from_binary(i.to_binary,[i.size,8]).reverse(1)
 ```
 
 #### 96. Given a two dimensional array, how to extract unique rows? (★★★)
