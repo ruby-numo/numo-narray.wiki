@@ -1,5 +1,3 @@
-# numpy docs
-
 ## in module numpy
 
 | numpy | numo-narray |
