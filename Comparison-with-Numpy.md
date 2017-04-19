@@ -1,6 +1,6 @@
 # Comparison with Numpy:
 
-## Indexing
+## Indexing (at a look)
 
 * Numpy:
 
@@ -14,7 +14,7 @@ a[ 0, ... , 1:5, 1: , ::-1, numpy.newaxis, : ]
 a[ 0, false, 1..4, 1..-1, (-1..0).step(-1), :new, true ]
 ```
 
-## Slice
+## Indexing (one to one)
 
 ```
 * Single Element
