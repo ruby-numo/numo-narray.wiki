@@ -88,7 +88,7 @@
 | [numpy.deg2rad](https://docs.scipy.org/doc/numpy/reference/generated/numpy.deg2rad.html#numpy.deg2rad) | [Numo::NArray#deg2rad](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#deg2rad-instance_method) |
 | [numpy.degrees](https://docs.scipy.org/doc/numpy/reference/generated/numpy.degrees.html#numpy.degrees) | [Numo::NArray#rad2deg](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#rad2deg-instance_method) |
 | [numpy.delete](https://docs.scipy.org/doc/numpy/reference/generated/numpy.delete.html#numpy.delete) | [Numo::NArray#delete](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#delete-instance_method) |
-| [numpy.diag](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diag.html#numpy.diag) |  |
+| [numpy.diag](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diag.html#numpy.diag) | http://ruby-numo.github.io/narray/narray/Numo/NArray.html#diagonal-instance_method |
 | [numpy.diag_indices](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diag_indices.html#numpy.diag_indices) |  |
 | [numpy.diag_indices_from](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diag_indices_from.html#numpy.diag_indices_from) |  |
 | [numpy.diagflat](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diagflat.html#numpy.diagflat) |  |
@@ -102,7 +102,7 @@
 | [numpy.ediff1d](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ediff1d.html#numpy.ediff1d) |  |
 | [numpy.einsum](https://docs.scipy.org/doc/numpy/reference/generated/numpy.einsum.html#numpy.einsum) |  |
 | [numpy.empty](https://docs.scipy.org/doc/numpy/reference/generated/numpy.empty.html#numpy.empty) | Numo::NArray.new |
-| [numpy.empty_like](https://docs.scipy.org/doc/numpy/reference/generated/numpy.empty_like.html#numpy.empty_like) | [Numo::NArray#new_narray](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#new_narray-instance_method) |
+| [numpy.empty_like](https://docs.scipy.org/doc/numpy/reference/generated/numpy.empty_like.html#numpy.empty_like) | [Numo::NArray#new_like](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#new_like-instance_method) |
 | [numpy.equal](https://docs.scipy.org/doc/numpy/reference/generated/numpy.equal.html#numpy.equal) | [Numo::NArray#eq](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#eq-instance_method) |
 | [numpy.exp](https://docs.scipy.org/doc/numpy/reference/generated/numpy.exp.html#numpy.exp) | [Numo::NMath.exp](http://ruby-numo.github.io/narray/narray/Numo/DFloat/Math.html#exp-class_method) |
 | [numpy.exp2](https://docs.scipy.org/doc/numpy/reference/generated/numpy.exp2.html#numpy.exp2) | [Numo::NMath.exp2](http://ruby-numo.github.io/narray/narray/Numo/DFloat/Math.html#exp2-class_method) |
@@ -154,12 +154,12 @@
 | [numpy.hstack](https://docs.scipy.org/doc/numpy/reference/generated/numpy.hstack.html#numpy.hstack) | [Numo::NArray.hstack](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#hstack-class_method) |
 | [numpy.hypot](https://docs.scipy.org/doc/numpy/reference/generated/numpy.hypot.html#numpy.hypot) | [Numo::NMath.hypot](http://ruby-numo.github.io/narray/narray/Numo/DFloat/Math.html#hypot-class_method) |
 | [numpy.i0](https://docs.scipy.org/doc/numpy/reference/generated/numpy.i0.html#numpy.i0) | [Numo::GSL::Sf.bessel_I0](http://ruby-numo.github.io/gsl/doc/Numo/GSL/Sf.html#bessel_I0-class_method) |
-| [numpy.identity](https://docs.scipy.org/doc/numpy/reference/generated/numpy.identity.html#numpy.identity) |  |
+| [numpy.identity](https://docs.scipy.org/doc/numpy/reference/generated/numpy.identity.html#numpy.identity) | http://ruby-numo.github.io/narray/narray/Numo/NArray.html#eye-class_method |
 | [numpy.imag](https://docs.scipy.org/doc/numpy/reference/generated/numpy.imag.html#numpy.imag) | [Numo::NArray#imag](http://ruby-numo.github.io/narray/narray/Numo/DComplex.html#imag-instance_method) |
 | [numpy.in1d](https://docs.scipy.org/doc/numpy/reference/generated/numpy.in1d.html#numpy.in1d) |  |
 | [numpy.indices](https://docs.scipy.org/doc/numpy/reference/generated/numpy.indices.html#numpy.indices) |  |
 | [numpy.info](https://docs.scipy.org/doc/numpy/reference/generated/numpy.info.html#numpy.info) | no plan (documentation) |
-| [numpy.inner](https://docs.scipy.org/doc/numpy/reference/generated/numpy.inner.html#numpy.inner) |  |
+| [numpy.inner](https://docs.scipy.org/doc/numpy/reference/generated/numpy.inner.html#numpy.inner) | [Numo::NArray#inner](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#inner-instance_method) |
 | [numpy.insert](https://docs.scipy.org/doc/numpy/reference/generated/numpy.insert.html#numpy.insert) | [Numo::NArray#insert](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#insert-instance_method) |
 | [numpy.interp](https://docs.scipy.org/doc/numpy/reference/generated/numpy.interp.html#numpy.interp) | [Numo::GSL::Spline](http://ruby-numo.github.io/gsl/doc/Numo/GSL/Spline.html) |
 | [numpy.intersect1d](https://docs.scipy.org/doc/numpy/reference/generated/numpy.intersect1d.html#numpy.intersect1d) |  |
@@ -185,7 +185,7 @@
 | [numpy.issubsctype](https://docs.scipy.org/doc/numpy/reference/generated/numpy.issubsctype.html#numpy.issubsctype) | no plan |
 | [numpy.ix_](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ix_.html#numpy.ix_) |  |
 | [numpy.kaiser](https://docs.scipy.org/doc/numpy/reference/generated/numpy.kaiser.html#numpy.kaiser) | (window function) |
-| [numpy.kron](https://docs.scipy.org/doc/numpy/reference/generated/numpy.kron.html#numpy.kron) |  |
+| [numpy.kron](https://docs.scipy.org/doc/numpy/reference/generated/numpy.kron.html#numpy.kron) | [Numo::NArray#kron](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#kron-instance_method) |
 | [numpy.ldexp](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ldexp.html#numpy.ldexp) | [Numo::NMath.ldexp](http://ruby-numo.github.io/narray/narray/Numo/DFloat/Math.html#ldexp-class_method) |
 | [numpy.left_shift](https://docs.scipy.org/doc/numpy/reference/generated/numpy.left_shift.html#numpy.left_shift) | [Numo::NArray#<<](http://ruby-numo.github.io/narray/narray/Numo/Int32.html#<<-instance_method) |
 | [numpy.less](https://docs.scipy.org/doc/numpy/reference/generated/numpy.less.html#numpy.less) | [Numo::NArray#lt](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#lt-instance_method) |
@@ -227,17 +227,17 @@
 | [numpy.nan_to_num](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nan_to_num.html#numpy.nan_to_num) |  |
 | [numpy.nanargmax](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nanargmax.html#numpy.nanargmax) | [Numo::NArray#max_index](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#max_index-instance_method) |
 | [numpy.nanargmin](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nanargmin.html#numpy.nanargmin) | [Numo::NArray#min_index](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#min_index-instance_method) |
-| [numpy.nancumprod](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nancumprod.html#numpy.nancumprod) | [Numo::NArray#cumprod](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#cumprod-instance_method) |
-| [numpy.nancumsum](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nancumsum.html#numpy.nancumsum) | [Numo::NArray#cumsum](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#cumsum-instance_method) |
+| [numpy.nancumprod](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nancumprod.html#numpy.nancumprod) | [Numo::NArray#cumprod(nan:true)](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#cumprod-instance_method) |
+| [numpy.nancumsum](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nancumsum.html#numpy.nancumsum) | [Numo::NArray#cumsum(nan:true)](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#cumsum-instance_method) |
 | [numpy.nanmax](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nanmax.html#numpy.nanmax) | [Numo::NArray#max](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#max-instance_method) |
-| [numpy.nanmean](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nanmean.html#numpy.nanmean) | [Numo::NArray#mean](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#mean-instance_method) |
+| [numpy.nanmean](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nanmean.html#numpy.nanmean) | [Numo::NArray#mean(nan:true)](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#mean-instance_method) |
 | [numpy.nanmedian](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nanmedian.html#numpy.nanmedian) | [Numo::NArray#median](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#median-instance_method) |
 | [numpy.nanmin](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nanmin.html#numpy.nanmin) | [Numo::NArray#min](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#min-instance_method) |
 | [numpy.nanpercentile](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nanpercentile.html#numpy.nanpercentile) |  |
-| [numpy.nanprod](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nanprod.html#numpy.nanprod) | [Numo::NArray#prod](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#prod-instance_method) |
-| [numpy.nanstd](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nanstd.html#numpy.nanstd) | [Numo::NArray#stddev](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#stddev-instance_method) |
-| [numpy.nansum](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nansum.html#numpy.nansum) | [Numo::NArray#sum](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#sum-instance_method) |
-| [numpy.nanvar](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nanvar.html#numpy.nanvar) | [Numo::NArray#var](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#var-instance_method) |
+| [numpy.nanprod](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nanprod.html#numpy.nanprod) | [Numo::NArray#prod(nan:true)](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#prod-instance_method) |
+| [numpy.nanstd](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nanstd.html#numpy.nanstd) | [Numo::NArray#stddev(nan:true)](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#stddev-instance_method) |
+| [numpy.nansum](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nansum.html#numpy.nansum) | [Numo::NArray#sum(nan:true)](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#sum-instance_method) |
+| [numpy.nanvar](https://docs.scipy.org/doc/numpy/reference/generated/numpy.nanvar.html#numpy.nanvar) | [Numo::NArray#var(nan:true)](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#var-instance_method) |
 | [numpy.negative](https://docs.scipy.org/doc/numpy/reference/generated/numpy.negative.html#numpy.negative) | [Numo::NArray#-@](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#-@-instance_method) |
 | [numpy.newaxis](https://docs.scipy.org/doc/numpy/reference/arrays.indexing.html#numpy.newaxis) | :new (Ruby symbol) |
 | [numpy.newbuffer](https://docs.scipy.org/doc/numpy/reference/generated/numpy.newbuffer.html#numpy.newbuffer) | no plan |
@@ -249,7 +249,7 @@
 | [numpy.ogrid](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ogrid.html#numpy.ogrid) |  |
 | [numpy.ones](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ones.html#numpy.ones) | [Numo::NArray.ones](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#ones-class_method) |
 | [numpy.ones_like](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ones_like.html#numpy.ones_like) | [Numo::NArray#new_ones](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#new_ones-instance_method) |
-| [numpy.outer](https://docs.scipy.org/doc/numpy/reference/generated/numpy.outer.html#numpy.outer) |  |
+| [numpy.outer](https://docs.scipy.org/doc/numpy/reference/generated/numpy.outer.html#numpy.outer) | [Numo::NArray#outer](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#outer-instance_method) |
 | [numpy.packbits](https://docs.scipy.org/doc/numpy/reference/generated/numpy.packbits.html#numpy.packbits) | Numo::UInt8.from\_binary(Numo::Bit.cast(a).to_binary) |
 | [numpy.pad](https://docs.scipy.org/doc/numpy/reference/generated/numpy.pad.html#numpy.pad) |  |
 | [numpy.partition](https://docs.scipy.org/doc/numpy/reference/generated/numpy.partition.html#numpy.partition) |  |
@@ -336,7 +336,7 @@
 | [numpy.tanh](https://docs.scipy.org/doc/numpy/reference/generated/numpy.tanh.html#numpy.tanh) | [Numo::NMath.tanh](http://ruby-numo.github.io/narray/narray/Numo/DFloat/Math.html#tanh-class_method) |
 | [numpy.tensordot](https://docs.scipy.org/doc/numpy/reference/generated/numpy.tensordot.html#numpy.tensordot) |  |
 | [numpy.tile](https://docs.scipy.org/doc/numpy/reference/generated/numpy.tile.html#numpy.tile) | [Numo::NArray#tile](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#tile-instance_method) |
-| [numpy.trace](https://docs.scipy.org/doc/numpy/reference/generated/numpy.trace.html#numpy.trace) |  |
+| [numpy.trace](https://docs.scipy.org/doc/numpy/reference/generated/numpy.trace.html#numpy.trace) | [Numo::NArray#trace](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#trace-instance_method) |
 | [numpy.transpose](https://docs.scipy.org/doc/numpy/reference/generated/numpy.transpose.html#numpy.transpose) | [Numo::NArray#transpose](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#transpose-instance_method) |
 | [numpy.trapz](https://docs.scipy.org/doc/numpy/reference/generated/numpy.trapz.html#numpy.trapz) |  |
 | [numpy.tri](https://docs.scipy.org/doc/numpy/reference/generated/numpy.tri.html#numpy.tri) |  |
