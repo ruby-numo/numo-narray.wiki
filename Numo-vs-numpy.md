@@ -81,16 +81,16 @@
 | [numpy.cos](https://docs.scipy.org/doc/numpy/reference/generated/numpy.cos.html#numpy.cos) | [Numo::NMath.cos](http://ruby-numo.github.io/narray/narray/Numo/DFloat/Math.html#cos-class_method) |
 | [numpy.cosh](https://docs.scipy.org/doc/numpy/reference/generated/numpy.cosh.html#numpy.cosh) | [Numo::NMath.cosh](http://ruby-numo.github.io/narray/narray/Numo/DFloat/Math.html#cosh-class_method) |
 | [numpy.count_nonzero](https://docs.scipy.org/doc/numpy/reference/generated/numpy.count_nonzero.html#numpy.count_nonzero) | nary.ne(0).count |
-| [numpy.cov](https://docs.scipy.org/doc/numpy/reference/generated/numpy.cov.html#numpy.cov) | [Numo::GSL::Stats.covariance](http://ruby-numo.github.io/gsl/doc/Numo/GSL/Stats.html#covariance-class_method) |
+| [numpy.cov](https://docs.scipy.org/doc/numpy/reference/generated/numpy.cov.html#numpy.cov) | [Numo::NArray#cov](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#cov-instance_method) |
 | [numpy.cross](https://docs.scipy.org/doc/numpy/reference/generated/numpy.cross.html#numpy.cross) |  |
 | [numpy.cumprod](https://docs.scipy.org/doc/numpy/reference/generated/numpy.cumprod.html#numpy.cumprod) | [Numo::NArray#cumprod](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#cumprod-instance_method) |
 | [numpy.cumsum](https://docs.scipy.org/doc/numpy/reference/generated/numpy.cumsum.html#numpy.cumsum) | [Numo::NArray#cumsum](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#cumsum-instance_method) |
 | [numpy.deg2rad](https://docs.scipy.org/doc/numpy/reference/generated/numpy.deg2rad.html#numpy.deg2rad) | [Numo::NArray#deg2rad](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#deg2rad-instance_method) |
 | [numpy.degrees](https://docs.scipy.org/doc/numpy/reference/generated/numpy.degrees.html#numpy.degrees) | [Numo::NArray#rad2deg](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#rad2deg-instance_method) |
 | [numpy.delete](https://docs.scipy.org/doc/numpy/reference/generated/numpy.delete.html#numpy.delete) | [Numo::NArray#delete](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#delete-instance_method) |
-| [numpy.diag](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diag.html#numpy.diag) | http://ruby-numo.github.io/narray/narray/Numo/NArray.html#diagonal-instance_method |
-| [numpy.diag_indices](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diag_indices.html#numpy.diag_indices) |  |
-| [numpy.diag_indices_from](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diag_indices_from.html#numpy.diag_indices_from) |  |
+| [numpy.diag](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diag.html#numpy.diag) | [Numo::NArray#diag](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#diag-instance_method) |
+| [numpy.diag_indices](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diag_indices.html#numpy.diag_indices) | [Numo::NArray.diag_indices](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#diag_indices-class_method) |
+| [numpy.diag_indices_from](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diag_indices_from.html#numpy.diag_indices_from) | [Numo::NArray#diag_indices](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#diag_indices-instance_method) |
 | [numpy.diagflat](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diagflat.html#numpy.diagflat) |  |
 | [numpy.diagonal](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diagonal.html#numpy.diagonal) | [Numo::NArray#diagonal](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#diagonal-instance_method) |
 | [numpy.diff](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diff.html#numpy.diff) | [Numo::NArray#diff](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#diff-instance_method) |
@@ -341,11 +341,11 @@
 | [numpy.trapz](https://docs.scipy.org/doc/numpy/reference/generated/numpy.trapz.html#numpy.trapz) |  |
 | [numpy.tri](https://docs.scipy.org/doc/numpy/reference/generated/numpy.tri.html#numpy.tri) |  |
 | [numpy.tril](https://docs.scipy.org/doc/numpy/reference/generated/numpy.tril.html#numpy.tril) | [Numo::NArray#tril](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#tril-instance_method) |
-| [numpy.tril_indices](https://docs.scipy.org/doc/numpy/reference/generated/numpy.tril_indices.html#numpy.tril_indices) |  |
+| [numpy.tril_indices](https://docs.scipy.org/doc/numpy/reference/generated/numpy.tril_indices.html#numpy.tril_indices) | [Numo::NArray.tril_indices](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#tril_indices-class_method) |
 | [numpy.tril_indices_from](https://docs.scipy.org/doc/numpy/reference/generated/numpy.tril_indices_from.html#numpy.tril_indices_from) | [Numo::NArray#tril_indices](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#tril_indices-instance_method) |
 | [numpy.trim_zeros](https://docs.scipy.org/doc/numpy/reference/generated/numpy.trim_zeros.html#numpy.trim_zeros) |  |
 | [numpy.triu](https://docs.scipy.org/doc/numpy/reference/generated/numpy.triu.html#numpy.triu) | [Numo::NArray#triu](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#triu-instance_method) |
-| [numpy.triu_indices](https://docs.scipy.org/doc/numpy/reference/generated/numpy.triu_indices.html#numpy.triu_indices) |  |
+| [numpy.triu_indices](https://docs.scipy.org/doc/numpy/reference/generated/numpy.triu_indices.html#numpy.triu_indices) | [Numo::NArray.triu_indices](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#triu_indices-class_method) |
 | [numpy.triu_indices_from](https://docs.scipy.org/doc/numpy/reference/generated/numpy.triu_indices_from.html#numpy.triu_indices_from) | [Numo::NArray#triu_indices](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#triu_indices-instance_method) |
 | [numpy.true_divide](https://docs.scipy.org/doc/numpy/reference/generated/numpy.true_divide.html#numpy.true_divide) |  |
 | [numpy.trunc](https://docs.scipy.org/doc/numpy/reference/generated/numpy.trunc.html#numpy.trunc) | [Numo::NArray#trunc](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#trunc-instance_method) |
