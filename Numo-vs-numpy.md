@@ -91,7 +91,7 @@
 | [numpy.diag](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diag.html#numpy.diag) | [Numo::NArray#diag](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#diag-instance_method) |
 | [numpy.diag_indices](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diag_indices.html#numpy.diag_indices) | [Numo::NArray.diag_indices](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#diag_indices-class_method) |
 | [numpy.diag_indices_from](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diag_indices_from.html#numpy.diag_indices_from) | [Numo::NArray#diag_indices](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#diag_indices-instance_method) |
-| [numpy.diagflat](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diagflat.html#numpy.diagflat) |  |
+| [numpy.diagflat](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diagflat.html#numpy.diagflat) | nary.flatten.diag |
 | [numpy.diagonal](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diagonal.html#numpy.diagonal) | [Numo::NArray#diagonal](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#diagonal-instance_method) |
 | [numpy.diff](https://docs.scipy.org/doc/numpy/reference/generated/numpy.diff.html#numpy.diff) | [Numo::NArray#diff](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#diff-instance_method) |
 | [numpy.digitize](https://docs.scipy.org/doc/numpy/reference/generated/numpy.digitize.html#numpy.digitize) |  |
@@ -111,7 +111,7 @@
 | [numpy.extract](https://docs.scipy.org/doc/numpy/reference/generated/numpy.extract.html#numpy.extract) | [Numo::NArray#\[\]](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#[]-class_method) |
 | [numpy.eye](https://docs.scipy.org/doc/numpy/reference/generated/numpy.eye.html#numpy.eye) | [Numo::NArray.eye](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#eye-class_method) |
 | [numpy.fabs](https://docs.scipy.org/doc/numpy/reference/generated/numpy.fabs.html#numpy.fabs) | [Numo::NArray#abs](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#abs-instance_method) |
-| [numpy.fill_diagonal](https://docs.scipy.org/doc/numpy/reference/generated/numpy.fill_diagonal.html#numpy.fill_diagonal) |  |
+| [numpy.fill_diagonal](https://docs.scipy.org/doc/numpy/reference/generated/numpy.fill_diagonal.html#numpy.fill_diagonal) | nary.diagonal.fill(value) |
 | [numpy.find_common_type](https://docs.scipy.org/doc/numpy/reference/generated/numpy.find_common_type.html#numpy.find_common_type) | similar to [Numo::NArray.upcast](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#upcast-class_method) (internal use) |
 | [numpy.fix](https://docs.scipy.org/doc/numpy/reference/generated/numpy.fix.html#numpy.fix) |  |
 | [numpy.flatnonzero](https://docs.scipy.org/doc/numpy/reference/generated/numpy.flatnonzero.html#numpy.flatnonzero) | [Numo::Bit#where](http://ruby-numo.github.io/narray/narray/Numo/Bit.html#where-instance_method) |
