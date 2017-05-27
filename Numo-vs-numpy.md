@@ -340,13 +340,13 @@
 | [numpy.transpose](https://docs.scipy.org/doc/numpy/reference/generated/numpy.transpose.html#numpy.transpose) | [Numo::NArray#transpose](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#transpose-instance_method) |
 | [numpy.trapz](https://docs.scipy.org/doc/numpy/reference/generated/numpy.trapz.html#numpy.trapz) |  |
 | [numpy.tri](https://docs.scipy.org/doc/numpy/reference/generated/numpy.tri.html#numpy.tri) |  |
-| [numpy.tril](https://docs.scipy.org/doc/numpy/reference/generated/numpy.tril.html#numpy.tril) |  |
+| [numpy.tril](https://docs.scipy.org/doc/numpy/reference/generated/numpy.tril.html#numpy.tril) | [Numo::NArray#tril](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#tril-instance_method) |
 | [numpy.tril_indices](https://docs.scipy.org/doc/numpy/reference/generated/numpy.tril_indices.html#numpy.tril_indices) |  |
-| [numpy.tril_indices_from](https://docs.scipy.org/doc/numpy/reference/generated/numpy.tril_indices_from.html#numpy.tril_indices_from) |  |
+| [numpy.tril_indices_from](https://docs.scipy.org/doc/numpy/reference/generated/numpy.tril_indices_from.html#numpy.tril_indices_from) | [Numo::NArray#tril_indices](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#tril_indices-instance_method) |
 | [numpy.trim_zeros](https://docs.scipy.org/doc/numpy/reference/generated/numpy.trim_zeros.html#numpy.trim_zeros) |  |
-| [numpy.triu](https://docs.scipy.org/doc/numpy/reference/generated/numpy.triu.html#numpy.triu) |  |
+| [numpy.triu](https://docs.scipy.org/doc/numpy/reference/generated/numpy.triu.html#numpy.triu) | [Numo::NArray#triu](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#triu-instance_method) |
 | [numpy.triu_indices](https://docs.scipy.org/doc/numpy/reference/generated/numpy.triu_indices.html#numpy.triu_indices) |  |
-| [numpy.triu_indices_from](https://docs.scipy.org/doc/numpy/reference/generated/numpy.triu_indices_from.html#numpy.triu_indices_from) |  |
+| [numpy.triu_indices_from](https://docs.scipy.org/doc/numpy/reference/generated/numpy.triu_indices_from.html#numpy.triu_indices_from) | [Numo::NArray#triu_indices](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#triu_indices-instance_method) |
 | [numpy.true_divide](https://docs.scipy.org/doc/numpy/reference/generated/numpy.true_divide.html#numpy.true_divide) |  |
 | [numpy.trunc](https://docs.scipy.org/doc/numpy/reference/generated/numpy.trunc.html#numpy.trunc) | [Numo::NArray#trunc](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#trunc-instance_method) |
 | [numpy.typename](https://docs.scipy.org/doc/numpy/reference/generated/numpy.typename.html#numpy.typename) | no plan (use class) |
