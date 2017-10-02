@@ -102,7 +102,7 @@
 | [numpy.ediff1d](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ediff1d.html#numpy.ediff1d) |  |
 | [numpy.einsum](https://docs.scipy.org/doc/numpy/reference/generated/numpy.einsum.html#numpy.einsum) |  |
 | [numpy.empty](https://docs.scipy.org/doc/numpy/reference/generated/numpy.empty.html#numpy.empty) | Numo::NArray.new |
-| [numpy.empty_like](https://docs.scipy.org/doc/numpy/reference/generated/numpy.empty_like.html#numpy.empty_like) | [Numo::NArray#new_like](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#new_like-instance_method) |
+| [numpy.empty_like](https://docs.scipy.org/doc/numpy/reference/generated/numpy.empty_like.html#numpy.empty_like) | [Numo::NArray.new_like](http://ruby-numo.github.io/narray/narray/Numo/NArray.html#new_like-class_method) |
 | [numpy.equal](https://docs.scipy.org/doc/numpy/reference/generated/numpy.equal.html#numpy.equal) | [Numo::NArray#eq](http://ruby-numo.github.io/narray/narray/Numo/DFloat.html#eq-instance_method) |
 | [numpy.exp](https://docs.scipy.org/doc/numpy/reference/generated/numpy.exp.html#numpy.exp) | [Numo::NMath.exp](http://ruby-numo.github.io/narray/narray/Numo/DFloat/Math.html#exp-class_method) |
 | [numpy.exp2](https://docs.scipy.org/doc/numpy/reference/generated/numpy.exp2.html#numpy.exp2) | [Numo::NMath.exp2](http://ruby-numo.github.io/narray/narray/Numo/DFloat/Math.html#exp2-class_method) |
