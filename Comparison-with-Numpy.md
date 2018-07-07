@@ -1,6 +1,6 @@
 # Comparison with Numpy:
 
-## Indexing (at a look)
+## Indexing (at a glance)
 
 * Numpy:
 
