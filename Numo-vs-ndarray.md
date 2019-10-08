@@ -20,8 +20,8 @@
 | [numpy.ndarray.\_\_float\_\_](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.__float__.html#numpy.ndarray.__float__) |  |
 | [numpy.ndarray.\_\_floordiv\_\_](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.__floordiv__.html#numpy.ndarray.__floordiv__) |  |
 | [numpy.ndarray.\_\_ge\_\_](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.__ge__.html#numpy.ndarray.__ge__) | [Numo::NArray#ge](http://ruby-numo.github.io/numo-narray/api/Numo/DFloat.html#ge-instance_method) |
-| [numpy.ndarray.\_\_getitem\_\_](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.__getitem__.html#numpy.ndarray.__getitem__) | [Numo::NArray#\[\]](http://ruby-numo.github.io/numo-narray/api/Numo/DFloat.html#[]-instance_method) |
-| [numpy.ndarray.\_\_getslice\_\_](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.__getslice__.html#numpy.ndarray.__getslice__) | [Numo::NArray#\[\]](http://ruby-numo.github.io/numo-narray/api/Numo/DFloat.html#[]-instance_method) |
+| [numpy.ndarray.\_\_getitem\_\_](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.__getitem__.html#numpy.ndarray.__getitem__) | [Numo::NArray#\[\]](http://ruby-numo.github.io/numo-narray/api/Numo/NArray.html#[]-instance_method) |
+| [numpy.ndarray.\_\_getslice\_\_](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.__getslice__.html#numpy.ndarray.__getslice__) | [Numo::NArray#\[\]](http://ruby-numo.github.io/numo-narray/api/Numo/NArray.html#[]-instance_method) |
 | [numpy.ndarray.\_\_gt\_\_](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.__gt__.html#numpy.ndarray.__gt__) | [Numo::NArray#gt](http://ruby-numo.github.io/numo-narray/api/Numo/DFloat.html#gt-instance_method) |
 | [numpy.ndarray.\_\_hex\_\_](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.__hex__.html#numpy.ndarray.__hex__) |  |
 | [numpy.ndarray.\_\_iadd\_\_](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.__iadd__.html#numpy.ndarray.__iadd__) | += |
@@ -89,8 +89,8 @@
 | [numpy.ndarray.\_\_setstate\_\_](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.__setstate__.html#numpy.ndarray.__setstate__) |  |
 | [numpy.ndarray.all](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.all.html#numpy.ndarray.all) | [Numo::Bit#all?](http://ruby-numo.github.io/numo-narray/api/Numo/Bit.html#all%3F-instance_method) |
 | [numpy.ndarray.any](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.any.html#numpy.ndarray.any) | [Numo::Bit#any?](http://ruby-numo.github.io/numo-narray/api/Numo/Bit.html#any%3F-instance_method) |
-| [numpy.ndarray.argmax](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.argmax.html#numpy.ndarray.argmax) | [Numo::NArray#max_index](http://ruby-numo.github.io/numo-narray/api/Numo/DFloat.html#max_index-instance_method) |
-| [numpy.ndarray.argmin](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.argmin.html#numpy.ndarray.argmin) | [Numo::NArray#min_index](http://ruby-numo.github.io/numo-narray/api/Numo/DFloat.html#min_index-instance_method) |
+| [numpy.ndarray.argmax](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.argmax.html#numpy.ndarray.argmax) | [Numo::NArray#argmax](http://ruby-numo.github.io/numo-narray/api/Numo/DFloat.html#argmax-instance_method), [Numo::NArray#max_index](http://ruby-numo.github.io/numo-narray/api/Numo/DFloat.html#max_index-instance_method) |
+| [numpy.ndarray.argmin](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.argmin.html#numpy.ndarray.argmin) | [Numo::NArray#argmin](http://ruby-numo.github.io/numo-narray/api/Numo/DFloat.html#argmin-instance_method), [Numo::NArray#min_index](http://ruby-numo.github.io/numo-narray/api/Numo/DFloat.html#min_index-instance_method) |
 | [numpy.ndarray.argpartition](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.argpartition.html#numpy.ndarray.argpartition) |  |
 | [numpy.ndarray.argsort](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.argsort.html#numpy.ndarray.argsort) | [Numo::NArray#sort_index](http://ruby-numo.github.io/numo-narray/api/Numo/DFloat.html#sort_index-instance_method) |
 | [numpy.ndarray.astype](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.astype.html#numpy.ndarray.astype) | [Numo::NArray#cast_to](http://ruby-numo.github.io/numo-narray/api/Numo/NArray.html#cast_to-instance_method) |
@@ -110,7 +110,7 @@
 | [numpy.ndarray.fill](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.fill.html#numpy.ndarray.fill) | [Numo::NArray#fill](http://ruby-numo.github.io/numo-narray/api/Numo/NArray.html#fill-instance_method) |
 | [numpy.ndarray.flatten](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.flatten.html#numpy.ndarray.flatten) | [Numo::NArray#flatten](http://ruby-numo.github.io/numo-narray/api/Numo/NArray.html#flatten-instance_method) |
 | [numpy.ndarray.getfield](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.getfield.html#numpy.ndarray.getfield) |  |
-| [numpy.ndarray.item](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.item.html#numpy.ndarray.item) | [Numo::NArray#\[\]](http://ruby-numo.github.io/numo-narray/api/Numo/DFloat.html#[]-instance_method) |
+| [numpy.ndarray.item](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.item.html#numpy.ndarray.item) | [Numo::NArray#\[\]](http://ruby-numo.github.io/numo-narray/api/Numo/NArray.html#[]-instance_method) |
 | [numpy.ndarray.itemset](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.itemset.html#numpy.ndarray.itemset) | Numo::NArray#\[\]= |
 | [numpy.ndarray.max](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.max.html#numpy.ndarray.max) | [Numo::NArray#max](http://ruby-numo.github.io/numo-narray/api/Numo/DFloat.html#max-instance_method) |
 | [numpy.ndarray.mean](https://docs.scipy.org/doc/numpy/reference/generated/numpy.ndarray.mean.html#numpy.ndarray.mean) | [Numo::NArray#mean](http://ruby-numo.github.io/numo-narray/api/Numo/DFloat.html#mean-instance_method) |
