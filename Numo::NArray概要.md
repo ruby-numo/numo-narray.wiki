@@ -1,0 +1,1 @@
+moved to https://github.com/ruby-numo/numo-narray/wiki/Numo::NArray-Overview-(Japanese)
