@@ -399,7 +399,7 @@ NArray は、次の条件メソッドを持ちます。
     ge (>=)
     lt (<)
     le (<=)
-    neary_eq
+    nearly_eq
     isnan
     isinf
     isfinite
